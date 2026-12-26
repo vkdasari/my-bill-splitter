@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+we are working on fair splits
+
 ## v0.1.0
 - Split a bill equally between people
 - Track who paid for what across a trip
